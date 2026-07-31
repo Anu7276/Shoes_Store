@@ -1,0 +1,280 @@
+@font-face{
+    font-family: 'Gothic';
+    src: url(./resources/Gothic\ 821\ Condensed.woff);
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Gothic;
+}
+
+:root{
+    --fresh-mint: #275848;
+    --dark-fresh-mint:#163027;
+    --banana-skin:#F6D700;
+    --white-skin:#FFF;
+    --mint-cream:#FAFBF8;
+    --rose-mint:#F1FAFA;
+}
+body{
+    background: var(--mint-cream);
+}
+.flex{
+    display: flex;
+    align-items: center;
+}
+.between{
+    justify-content: space-between;
+}
+li{
+    list-style: none;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+.container{
+    width: min(1400px, 100%);
+    margin-inline: auto;
+}
+.wrapper{
+    padding-inline: 1rem;
+}
+.bg-fresh-mint{
+    background: var(--fresh-mint) ;
+}
+/* header style */
+.link{
+    color: var(--mint-cream);
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: .1rem;
+}
+header a{
+    text-decoration: none;
+}
+.navlist{
+    gap: 2.5rem;
+}
+.navbar{
+    min-height: 13vh;
+}
+.logo{
+    font-size: 2.2rem;
+    text-transform: uppercase;
+   color: var(--white-skin);
+
+}
+.hamburger{
+    color: var(--white-skin);
+    font-size: 1.6rem;
+    display: none;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+.mobile-list{
+    display: none;
+}
+.mobile-list .link{
+ font-size: 1.1rem;
+ color: var(--dark-fresh-mint);
+ text-transform: uppercase;
+ font-family: Gothic;
+}
+
+
+
+
+/* section styleing */
+.hero-content{
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+.hero-content h1{
+    font-size: clamp(8rem, 55vh, 34rem);
+    color: var(--white-skin);
+    text-transform: uppercase;
+    letter-spacing: clamp(-1rem, -1.5vw, -0.25rem);
+    line-height: 100%;
+    text-shadow: 0 0 1.5rem var(--dark-fresh-mint);
+}
+.wavy-shape{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: block;
+}
+.shoe{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-20deg);
+    width: 54vh;
+}
+
+.hero-inner{
+    position: absolute;
+    width: 100%;
+    min-height: 30vh;
+    bottom: 150px;
+    align-items: flex-end;
+    z-index: 1;
+}
+.circle{
+    position: relative;
+    width: 10rem;
+    aspect-ratio: 1;
+    align-self: flex-start;
+    border-radius: 100vh;
+    background: var(--banana-skin);
+}
+
+.circle::before{
+    content: '# 1 Best Sneakers';
+    position: absolute;
+    font-size: 3.7rem;
+    text-transform: uppercase;
+    line-height: 100%;
+    text-shadow: .3rem .3rem 0 var(--white-skin);
+    top: 50%;
+    left: 50%;
+    width: 13rem;
+    transform: translate(-50%, -50%) rotate(-20deg);
+}
+.para{
+    max-width: 320px;
+    color: var(--dark-fresh-mint);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cylinder{
+    padding: 0 1rem 1rem;
+    background: var(--fresh-mint);
+}
+
+.inner-cylinder{
+    background: var(--banana-skin);
+    width: 100%;
+    min-height: 17vh;
+    border-radius: 100vw;
+    white-space: nowrap;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.inner-cylinder h4{
+    font-size: clamp(1.75rem, 4.5vw, 5rem);
+    text-transform: uppercase;
+    color: var(--fresh-mint);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media  screen and (max-width:780px){
+    .navlist{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+    }
+
+    .navbar{
+        position: relative;
+    }
+    .mobile-list{
+        display: block;
+        position: absolute;
+        background: var(--banana-skin);
+        top: calc(100% - 1rem);
+        left: -100%;
+        transform: translateX(-50%);
+        padding: 3rem;
+        border-radius: 5rem;
+        width: 20rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        box-shadow: black 0 2rem 6rem 0;
+        outline: .4rem solid var(--white-skin);
+        z-index: 1;
+        transition: .5s ease-in-out;
+
+    }
+    .mobile-list-active{
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .hero-content h1{
+        font-size: clamp(6rem, 32vw, 12rem);
+        letter-spacing: -0.35rem;
+    }
+
+    .shoe{
+        width: min(80vw, 30rem);
+    }
+
+    .hero-inner{
+        min-height: 22vh;
+        bottom: 2rem;
+    }
+
+    .circle{
+        width: 5rem;
+    }
+
+    .circle::before{
+        width: 7rem;
+        font-size: 1.8rem;
+        text-shadow: .15rem .15rem 0 var(--white-skin);
+    }
+
+    .para{
+        max-width: 14rem;
+        font-size: 0.9rem;
+    }
+    
+}
