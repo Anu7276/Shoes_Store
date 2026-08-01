@@ -24,6 +24,8 @@ body{
 .flex{
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
+
 }
 .between{
     justify-content: space-between;
@@ -41,6 +43,10 @@ img{
 }
 .wrapper{
     padding-inline: 1rem;
+}
+
+.p-block{
+    padding-block: 7rem;
 }
 .bg-fresh-mint{
     background: var(--fresh-mint) ;
@@ -101,6 +107,7 @@ header a{
     letter-spacing: clamp(-1rem, -1.5vw, -0.25rem);
     line-height: 100%;
     text-shadow: 0 0 1.5rem var(--dark-fresh-mint);
+    text-align: center;
 }
 .wavy-shape{
     position: absolute;
@@ -114,6 +121,9 @@ header a{
     left: 50%;
     transform: translate(-50%, -50%) rotate(-20deg);
     width: 54vh;
+}
+.hero-section{
+    border-radius: 0 0 5rem 5rem;
 }
 
 .hero-inner{
@@ -173,14 +183,80 @@ header a{
     color: var(--fresh-mint);
 }
 
+.mobile-para{
+    color: var(--white-skin);
+    max-width: 350px;
+    text-align: center;
+    display: none;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;
+}
+.p-block h2{
+    font-size: 7.5vw;
+    color: var(--fresh-mint);
+    text-transform: uppercase;
+    letter-spacing: -.25rem;
+}
+.capsule{
+    position: relative;
+    display: inline-block;
+    width: clamp(8rem, 15vw, 15rem);
+    height: clamp(3.5rem, 5vw, 5rem);
+    background: linear-gradient(
+        90deg,
+        pink,
+        #d4d4d4
+    );
+    border-radius: 100vh;
+    vertical-align: middle;
+    overflow: visible;
+}
+.capsule img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10rem;
+    max-width: none;
+    transform: translate(-50%, -50%);
+    transition: .3s ease-in-out;
+}
 
+.capsule:hover img{
+    transform: translate(-50%,-35%) rotate(45deg);
+}
+.profile{
+    width: 4rem;
+    aspect-ratio: 1;
+    border-radius: 105vw;
+    border: .3rem solid  var(--white-skin);
+    overflow: hidden;
+}
+.profile:nth-child(2),.profile:nth-child(3){
+    margin-left: -1rem;
+}
+.profile img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 
+h5{
+    font-size: 3vw;
+    margin-left: 1rem;
+    text-transform: uppercase;
+    color: var(--fresh-mint);
 
+}
 
-
-
-
-
+.btn{
+    background: var(--fresh-mint);
+    color: var(--white-skin);
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    padding:  1rem 2rem;
+    border-radius: 100vw;
+    border: .4rem solid var(--white-skin);
+}
 
 
 
@@ -241,6 +317,7 @@ header a{
         outline: .4rem solid var(--white-skin);
         z-index: 1;
         transition: .5s ease-in-out;
+        z-index: 10;
 
     }
     .mobile-list-active{
@@ -276,5 +353,47 @@ header a{
         max-width: 14rem;
         font-size: 0.9rem;
     }
-    
+    .hero-content{
+        min-height: 83vh;
+        padding-top: 2rem;
+
+    }
+    .hero-inner{
+        display: none;
+    }
+    .shoe{
+        width: 27rem;
+        top: 60%;
+    }
+    .mobile-para{
+        display: block;
+    }
+    .inner-cylinder h4{
+        font-size: clamp(1.8rem, 8vw, 3rem);
+    }
+    .inner-cylinder{
+        min-height: 13vh;
+        justify-content: center;
+        padding: 1rem;
+    }
+    .gap{
+        gap:2.5rem;
+    }
+    h2{
+        font-size: 4.4rem;
+        letter-spacing: -.1rem;
+
+    }
+
+    h5{
+        font-size: 1.9rem;
+
+    }
+    .profile{
+        width: 3rem;
+    }
+    .btn{
+        font-size: 1.5rem;
+        border-width: .2rem;
+    }
 }
