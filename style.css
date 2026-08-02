@@ -84,6 +84,95 @@ header a{
 .mobile-list{
     display: none;
 }
+
+/* mini cart */
+.cart-wrapper{
+    position: relative;
+}
+.cart-count{
+    display: inline-block;
+    min-width: 1.1rem;
+    text-align: center;
+    background: var(--banana-skin);
+    color: var(--fresh-mint);
+    font-size: .7rem;
+    font-weight: 700;
+    border-radius: 50%;
+    padding: .1rem .35rem;
+    margin-left: .3rem;
+    vertical-align: middle;
+}
+.cart-dropdown{
+    display: none;
+    position: absolute;
+    top: 140%;
+    right: 0;
+    width: 300px;
+    max-height: 400px;
+    overflow-y: auto;
+    background: var(--mint-cream);
+    border-radius: 1rem;
+    box-shadow: 0 1rem 2rem rgba(0,0,0,.35);
+    padding: 1rem;
+    z-index: 30;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cart-dropdown.active{
+    display: block;
+}
+.cart-dropdown h4{
+    color: var(--fresh-mint);
+    text-transform: uppercase;
+    margin-bottom: .5rem;
+    font-size: 1rem;
+}
+.cart-item{
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    border-bottom: 1px solid var(--rose-mint);
+    padding: .5rem 0;
+}
+.cart-item img{
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    background: var(--rose-mint);
+    border-radius: .5rem;
+}
+.cart-item-info{
+    flex: 1;
+}
+.cart-item-info h5{
+    font-size: .85rem;
+    color: var(--dark-fresh-mint);
+    text-transform: none;
+    margin: 0;
+}
+.cart-item-info p{
+    font-size: .8rem;
+    color: var(--fresh-mint);
+    margin: 0;
+}
+.cart-item button{
+    background: transparent;
+    border: none;
+    color: #c0392b;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.cart-empty{
+    text-align: center;
+    padding: 1rem 0;
+    color: var(--dark-fresh-mint);
+    font-size: .9rem;
+}
+#cartTotal{
+    margin-top: .5rem;
+    text-align: right;
+    font-weight: 700;
+    color: var(--fresh-mint);
+}
 .mobile-list .link{
  font-size: 1.1rem;
  color: var(--dark-fresh-mint);
@@ -91,10 +180,6 @@ header a{
  font-family: Gothic;
 }
 
-
-
-
-/* section styleing */
 .hero-content{
     min-height: 100vh;
     position: relative;
@@ -120,7 +205,7 @@ header a{
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%) rotate(-20deg);
-    width: 54vh;
+    width: 94vh;
 }
 .hero-section{
     border-radius: 0 0 5rem 5rem;

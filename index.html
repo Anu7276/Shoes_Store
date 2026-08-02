@@ -30,8 +30,16 @@
                 <li>
                 <a href="#" class="link">Search</a>
                 </li>
-                <li>
-                <a href="#" class="link">Cart</a>
+                <li class="cart-wrapper">
+                    <a href="#" class="link" id="cartIcon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span id="cartCount" class="cart-count">0</span>
+                    </a>
+                    <div class="cart-dropdown" id="cartDropdown">
+                        <h4>Your Cart</h4>
+                        <div id="cartItems"></div>
+                        <p id="cartTotal"></p>
+                    </div>
                 </li>
                 <li>
                 <a href="#" class="link">Wishlist</a>
@@ -60,7 +68,7 @@
                 <a href="#" class="link">Search</a>
                 </li>
                 <li>
-                <a href="#" class="link">Cart</a>
+                <a href="Addtocard.html" class="link">Cart</a>
                 </li>
                 <li>
                 <a href="#" class="link">Wishlist</a>
@@ -151,19 +159,35 @@
                 <div class="card-container flex wrapper">
                     <div class="card">
                         <img src="./resources/shoe1.png" alt="Sneaker product one">
-                        <a href="#" class="btn">Add to cart</a>
+                        <a href="#" class="btn add-to-cart"
+                           data-image="./resources/shoe1.png"
+                           data-name="Classic Runner"
+                           data-price="2999"
+                           data-desc="Lightweight everyday sneaker for all-day comfort.">Add to cart</a>
                     </div>
                     <div class="card">
                         <img src="./resources/shoe2.png" alt="Sneaker product two">
-                        <a href="#" class="btn">Add to cart</a>
+                        <a href="#" class="btn add-to-cart"
+                           data-image="./resources/shoe2.png"
+                           data-name="Urban Street"
+                           data-price="3499"
+                           data-desc="Bold street-style sneaker with premium cushioning.">Add to cart</a>
                     </div>
                     <div class="card">
                         <img src="./resources/shoe3.png" alt="Sneaker product three">
-                        <a href="#" class="btn">Add to cart</a>
+                        <a href="#" class="btn add-to-cart"
+                           data-image="./resources/shoe3.png"
+                           data-name="Trail Blazer"
+                           data-price="3999"
+                           data-desc="Rugged sneaker built for outdoor adventures.">Add to cart</a>
                     </div>
                     <div class="card">
                         <img src="./resources/shoe4.png" alt="Sneaker product four">
-                        <a href="#" class="btn">Add to cart</a>
+                        <a href="#" class="btn add-to-cart"
+                           data-image="./resources/shoe4.png"
+                           data-name="Elite Sport"
+                           data-price="4499"
+                           data-desc="Performance sneaker designed for speed and agility.">Add to cart</a>
                     </div>
                 </div>
             </div>
