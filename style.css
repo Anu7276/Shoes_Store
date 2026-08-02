@@ -309,7 +309,7 @@ h3{
 .product-class h3{
     color: var(--white-skin);
 }
-.product .para{
+.product-class .para{
     text-align: right;
 }
 .icon-btn{
@@ -350,12 +350,86 @@ h3{
 .m-top{
     margin-top: 5rem;
 }
+.intoimage{
+    width: 100%;
+    height: 85vh;
+    border-radius: 5rem;
+    background-color: var(--rose-mint);
+    background-image: url('./resources/shoe\ bg.jpeg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    justify-content: center;
 
 
+}
+.intoimage .btn{
+    background: var(--banana-skin);
+    color: var(--fresh-mint);
+}
+.btn:hover{
+    background: orangered;
+    color: var(--white-skin);
 
+}
+.Contact{
+    width: 80%;
+    margin: auto;
+    position: relative;
+}
+.Contact .icon-btn{
+    background: var(--fresh-mint);
+    color: var(--banana-skin);
+}
 
+.ft-list{
+    justify-content: center;
+    gap: 2rem;
+    min-height: 17vh;
+}
+.ft-list{
+    background: var(--rose-mint);
+    padding: 1rem 3rem;
+    border-radius: 5rem;
+    text-transform: uppercase;
+    color: var(--fresh-mint);
+    transition: .2s ease-in-out;
+}
+.ft-link{
+    color: var(--fresh-mint);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 100vw;
+}
+.ft-link:hover{
+ background: var(--fresh-mint);
+ color: var(--white-skin);
+}
+.cpwrite{
+    padding-block: 1rem;
+}
+.cpwrite p{
+color: var(--fresh-mint);
+text-transform: uppercase;
+font-size: 1rem;
+text-align: center;
+}
+.ct-image{
+    position: absolute;
+    width: 12rem;
+    left: 60%;
+    top: 170px;
+    transition: all .3s ease-in-out;
+    filter: drop-shadow( 0 1rem 1rem black);
+}
+.Contact:hover .ct-image{
+    top: 10px;
+    transform: rotate(-20deg);
+}
 
-
+.Contact:hover .icon-btn{
+ transform: rotate(-50deg);
+}
 
 
 
@@ -495,5 +569,17 @@ h3{
     }
     .category .inner-cylinder{
         justify-content: space-between;
+    }
+    .intoimage{
+        height: 50vh;
+    }
+
+    .Contact{
+        width: 100%;
+        justify-content: space-between;
+    }
+    .ct-image{
+        width: 9rem;
+        left: 45%;
     }
 }
