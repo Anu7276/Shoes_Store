@@ -16,7 +16,7 @@
     --banana-skin:#F6D700;
     --white-skin:#FFF;
     --mint-cream:#FAFBF8;
-    --rose-mint:#F1FAFA;
+    --rose-mint:#F1EAEA;
 }
 body{
     background: var(--mint-cream);
@@ -256,12 +256,100 @@ h5{
     padding:  1rem 2rem;
     border-radius: 100vw;
     border: .4rem solid var(--white-skin);
+    display: inline-block;
+    text-decoration: none;
 }
+h3{
+    font-size: 6vw;
+    line-height: 100%;
+    text-transform: uppercase;
+    color: var(--fresh-mint);
+    z-index: 3;
+
+}
+.card-container{
+    gap: 1rem;
+    margin-top: -2rem;
+}
+.card{
+    flex: 1;
+    flex-basis: 300px;
+    background: var(--rose-mint);
+    height: 70vh;
+    border-radius: 5rem;
+    position: relative;
+    overflow: hidden;
+}
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.card .btn{
+    position: absolute;
+    bottom: -100px;
+    width: 80%;
+    left:50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+    text-align: center;
+    transition: 1s ease-in-out;
 
 
+}
+.card:hover .btn{
+    bottom: 30px;
+}
+.card .btn:hover{
+    background:var(--banana-skin);
+    color: var(--fresh-mint);
 
+}
+.product-class .para,
+.product-class h3{
+    color: var(--white-skin);
+}
+.product .para{
+    text-align: right;
+}
+.icon-btn{
+    width: 5rem;
+    aspect-ratio: 1;
+    outline: .4rem solid var(--white-skin);
+    background: var(--banana-skin);
+    color: var(--fresh-mint);
+    font-size: 2rem;
+    border-radius: 100vw;
+    display: grid;
+    place-items: center;
+    text-decoration: none;
+    transition: all .3s ease-in-out;
 
+}
+.category .inner-cylinder{
+ background: var(--dark-fresh-mint);
+ transition: .3s ease-in-out;
 
+}
+.category .inner-cylinder h4{
+    color: var(--white-skin);
+    transition: .3s ease-in-out;
+}
+.category .inner-cylinder:hover{
+ background: var(--banana-skin);
+
+}
+.category .inner-cylinder:hover h4{
+    color: var(--fresh-mint);
+}
+.category .inner-cylinder:hover .icon-btn{
+    color: var(--banana-skin);
+    background: var(--fresh-mint);
+    transform: rotate(-50deg);
+}
+.m-top{
+    margin-top: 5rem;
+}
 
 
 
@@ -379,7 +467,7 @@ h5{
     .gap{
         gap:2.5rem;
     }
-    h2{
+    .p-block h2{
         font-size: 4.4rem;
         letter-spacing: -.1rem;
 
@@ -395,5 +483,17 @@ h5{
     .btn{
         font-size: 1.5rem;
         border-width: .2rem;
+    }
+
+
+    h3{
+        font-size: 3.7rem;
+
+    }
+    .card-container{
+        margin-top: 2rem;
+    }
+    .category .inner-cylinder{
+        justify-content: space-between;
     }
 }
